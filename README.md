@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hey there — I'm novak8mesh 👋
 
-<!--
-**novak8mesh/novak8mesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programming, memory layouts, and network protocols. Based in Perth.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Maintaining small utilities and automation scripts
+- 🤝 Open to open-source issues and pull requests
+- 📖 Reading RFCs and standard library source code
+- ⚡ Fun fact: best fixes happen after a short walk
+- ✨ Pragmatic code over hype
+
+![NITRO](https://img.shields.io/badge/NITRO-f59e0b?style=for-the-badge) ![PINIA](https://img.shields.io/badge/PINIA-f59e0b?style=for-the-badge) ![UNOCSS](https://img.shields.io/badge/UNOCSS-f59e0b?style=for-the-badge) ![NUXT](https://img.shields.io/badge/NUXT-f59e0b?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=novak8mesh&theme=dracula" alt="novak8mesh GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=novak8mesh&theme=dracula" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=novak8mesh&theme=dracula&hide_border=true&background=0D1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b" alt="novak8mesh streak" />
+
+#### Currently
+
+- 🚶 walking it off between bugs
+- 🍜 hunting for the best noodles nearby
+- 🎮 retro games when the build breaks
+
+---
+
+![Followers](https://img.shields.io/github/followers/novak8mesh?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40NOVAK8MESH-f59e0b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/novak8mesh)
+
+<sub>Issues and pull requests are welcome — I read everything.</sub>
